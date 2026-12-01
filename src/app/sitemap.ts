@@ -58,8 +58,6 @@ function imagesForRoute(path: string): string[] {
 }
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const lastModified = new Date();
-
   const dynamicRoutes = [
     ...getAllSubdivisionSlugs().map((slug) => ({
       path: `/skye-canyon/${slug}`,
@@ -80,7 +78,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [...staticRoutes, ...dynamicRoutes].map((route) => ({
     url: `${baseUrl}${route.path}`,
-    lastModified,
     changeFrequency: route.changeFrequency,
     priority: route.priority,
     images: imagesForRoute(route.path),
