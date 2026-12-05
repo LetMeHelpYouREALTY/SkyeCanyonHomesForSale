@@ -105,7 +105,9 @@ export default function ComprehensiveSchemaMarkup({
     name: siteConfig.businessName,
     alternateName: siteConfig.name,
     url: siteConfig.url,
-    publisher: { '@id': `${siteConfig.url}/#organization` },
+    description: `Hyperlocal ${siteConfig.hyperlocal.entity} / ZIP ${siteConfig.hyperlocal.zip} site for Dr. Jan Duffy — not a clone of Sun City Summerlin, Centennial Hills, Providence, or Arroyo at Skyeview.`,
+    // Prefer LocalBusiness publisher (NAP) over a parallel #organization node.
+    publisher: { '@id': `${siteConfig.url}/#localbusiness` },
     potentialAction: {
       '@type': 'SearchAction',
       target: {

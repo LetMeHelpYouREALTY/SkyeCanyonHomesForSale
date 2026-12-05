@@ -112,16 +112,7 @@ export function buildLocalBusinessJsonLd(): Record<string, unknown> {
           `https://www.google.com/maps/place/?q=place_id:${siteConfig.placeId}`,
         ],
       },
-      {
-        '@type': 'WebSite',
-        '@id': `${siteConfig.url}/#website`,
-        name: siteConfig.businessName,
-        alternateName: siteConfig.name,
-        url: siteConfig.url,
-        description: `Hyperlocal ${hyperlocal.entity} / ZIP ${hyperlocal.zip} site for Dr. Jan Duffy — not a clone of Sun City Summerlin, Centennial Hills, Providence, or Arroyo at Skyeview.`,
-        publisher: { '@id': `${siteConfig.url}/#localbusiness` },
-        inLanguage: 'en-US',
-      },
+      // WebSite lives only in ComprehensiveSchemaMarkup (#website + SearchAction).
     ],
   };
 }
