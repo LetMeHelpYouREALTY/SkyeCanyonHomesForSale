@@ -16,7 +16,6 @@ export default function ComprehensiveSchemaMarkup({
   breadcrumbs = [],
 }: SchemaMarkupProps) {
   const organizationSchema = {
-    '@context': 'https://schema.org',
     '@type': 'Organization',
     '@id': `${siteConfig.url}/#organization`,
     name: siteConfig.businessName,
@@ -36,6 +35,7 @@ export default function ComprehensiveSchemaMarkup({
       postalCode: siteConfig.address.zip,
       addressCountry: siteConfig.address.country,
     },
+    knowsAbout: [...siteConfig.hyperlocal.proofs],
     sameAs: [
       ...Object.values(siteConfig.social),
       siteConfig.googleMapsUrl,
@@ -50,7 +50,6 @@ export default function ComprehensiveSchemaMarkup({
 
     const serviceSchemas: Record<string, object> = {
       'buyer-agent': {
-        '@context': 'https://schema.org',
         '@type': 'Service',
         name: 'Skye Canyon Buyer Agent Services',
         description: 'Buyer representation for Skye Canyon homes and investment properties in Las Vegas NV 89166.',
@@ -59,7 +58,6 @@ export default function ComprehensiveSchemaMarkup({
         serviceType: 'Real Estate Buyer Agent',
       },
       'first-time-buyer': {
-        '@context': 'https://schema.org',
         '@type': 'Service',
         name: 'Skye Canyon First-Time Buyer Services',
         description: 'Support for first-time homebuyers including loan guidance and closing assistance.',
@@ -67,7 +65,6 @@ export default function ComprehensiveSchemaMarkup({
         serviceType: 'First-Time Homebuyer Assistance',
       },
       'luxury-properties': {
-        '@context': 'https://schema.org',
         '@type': 'Service',
         name: 'Skye Canyon Luxury Property Services',
         description: 'Luxury home marketing and sales for high-end Skye Canyon properties.',
@@ -75,7 +72,6 @@ export default function ComprehensiveSchemaMarkup({
         serviceType: 'Luxury Real Estate',
       },
       'new-construction': {
-        '@context': 'https://schema.org',
         '@type': 'Service',
         name: 'Skye Canyon New Construction Services',
         description: 'New construction home sales with builder partnerships.',
@@ -93,7 +89,6 @@ export default function ComprehensiveSchemaMarkup({
     }
 
     return {
-      '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
       itemListElement: breadcrumbs.map((crumb, index) => ({
         '@type': 'ListItem',
@@ -105,13 +100,14 @@ export default function ComprehensiveSchemaMarkup({
   };
 
   const websiteSchema = {
-    '@context': 'https://schema.org',
     '@type': 'WebSite',
     '@id': `${siteConfig.url}/#website`,
     name: siteConfig.businessName,
     alternateName: siteConfig.name,
     url: siteConfig.url,
-    publisher: { '@id': `${siteConfig.url}/#organization` },
+    description: `Hyperlocal ${siteConfig.hyperlocal.entity} / ZIP ${siteConfig.hyperlocal.zip} site for Dr. Jan Duffy — not a clone of Sun City Summerlin, Centennial Hills, Providence, or Arroyo at Skyeview.`,
+    // Prefer LocalBusiness publisher (NAP) over a parallel #organization node.
+    publisher: { '@id': `${siteConfig.url}/#localbusiness` },
     potentialAction: {
       '@type': 'SearchAction',
       target: {
@@ -123,22 +119,33 @@ export default function ComprehensiveSchemaMarkup({
     inLanguage: 'en-US',
   };
 
-  const schemas = [
-    organizationSchema,
-    websiteSchema,
-    getServiceSchema(),
-    getBreadcrumbSchema(),
-  ].filter(Boolean);
+  const hyperlocalNote = {
+    '@type': 'WebPage',
+    '@id': `${siteConfig.url}/#hyperlocal`,
+    name: `${siteConfig.hyperlocal.entity} hyperlocal uniqueness`,
+    description: `Unique ${siteConfig.hyperlocal.entity} / ZIP ${siteConfig.hyperlocal.zip} coverage for Dr. Jan Duffy on Skye Canyon Park Drive — distinct from Sun City Summerlin, Centennial Hills, Providence (Hualapai Way), and Arroyo at Skyeview (Vanhoy Creek).`,
+    about: siteConfig.hyperlocal.proofs.map((proof) => ({
+      '@type': 'Thing',
+      name: proof,
+    })),
+    isPartOf: { '@id': `${siteConfig.url}/#website` },
+  };
+
+  const graph = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      organizationSchema,
+      websiteSchema,
+      hyperlocalNote,
+      getServiceSchema(),
+      getBreadcrumbSchema(),
+    ].filter(Boolean),
+  };
 
   return (
-    <>
-      {schemas.map((schema, index) => (
-        <script
-          key={index}
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
-        />
-      ))}
-    </>
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(graph) }}
+    />
   );
 }

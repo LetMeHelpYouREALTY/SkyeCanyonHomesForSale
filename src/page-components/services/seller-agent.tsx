@@ -1,5 +1,6 @@
 'use client';
 
+import AeoLeadAnswer from '@/components/aeo-lead-answer';
 import { CalendlyPopupButton } from '@/components/calendly-widget';
 import HomebotWidget from '@/components/homebot-widget';
 import PageHero from '@/components/sections/page-hero';
@@ -16,8 +17,8 @@ export default function SellerAgentServices() {
       <div className="min-h-screen bg-gray-50">
 
       <PageHero
-        title="Skye Canyon Listing Agent"
-        subtitle="Listing and marketing for Skye Canyon resale and luxury homes in Las Vegas NV 89166. Confirm comps on live MLS."
+        title={`${siteConfig.hyperlocal.entity} Listing Agent | Dr. Jan Duffy`}
+        subtitle={`Listing and marketing for ${siteConfig.hyperlocal.entity} resale homes in Las Vegas NV ${siteConfig.hyperlocal.zip}. Confirm comps on live MLS.`}
         {...getHeroImageProps('seller-agent')}
       >
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -42,6 +43,11 @@ export default function SellerAgentServices() {
           </a>
         </div>
       </PageHero>
+
+        <AeoLeadAnswer
+          page="selling"
+          heading={`How do I sell a home in ${siteConfig.hyperlocal.entity} ${siteConfig.hyperlocal.zip}?`}
+        />
 
         {/* Home Valuation Widget */}
         <section className="py-16 bg-white">

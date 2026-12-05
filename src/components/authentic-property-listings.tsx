@@ -102,7 +102,7 @@ export default function AuthenticPropertyListings() {
               <h4 className="font-semibold mb-3">Community Features</h4>
               <ul className="space-y-2 text-sm">
                 <li>• 24/7 guard-gated security</li>
-                <li>• TPC Las Vegas golf course access</li>
+                <li>• Desert Highlands Golf Course within Skye Canyon</li>
                 <li>• Desert Highlands amenities</li>
                 <li>• Walking trails and parks</li>
                 <li>• CCSD campuses: Scherkenbach, Bilbray, Divich, Arbor View</li>
