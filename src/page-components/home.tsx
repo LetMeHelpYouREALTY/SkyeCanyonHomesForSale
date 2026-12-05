@@ -1,5 +1,6 @@
 'use client';
 
+import AeoLeadAnswer from '@/components/aeo-lead-answer';
 import AgentBio from '@/components/agent-bio';
 import { CalendlyPopupButton, CalendlyAfterListings } from '@/components/calendly-widget';
 import CallToAction from '@/components/call-to-action';
@@ -77,6 +78,10 @@ export default function Home() {
 
       <div className="min-h-screen bg-white">
         <HeroSection />
+        <AeoLeadAnswer
+          page="home"
+          heading={`Who helps with ${siteConfig.hyperlocal.entity} homes in ${siteConfig.hyperlocal.zip}?`}
+        />
 
         <section className="py-16 bg-white">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -175,11 +180,13 @@ export default function Home() {
                 Desert Highlands Golf Course Homes
               </h2>
               <h3 className="text-lg font-semibold text-gray-800 mb-3">
-                Fairway lots in Skye Canyon, Las Vegas NV 89166
+                Fairway lots inside the Skye Canyon master plan, Las Vegas NV{' '}
+                {siteConfig.hyperlocal.zip}
               </h3>
               <p className="text-gray-600 mb-6">
-                Compare golf-course, interior, and new-construction floor plans with live MLS data.
-                Dr. Jan Duffy walks the inventory at {siteConfig.address.formatted}.
+                Desert Highlands is Skye Canyon&apos;s course — not a Sun City Summerlin amenity.
+                Compare golf-corridor, interior, and Century Communities floor plans with live MLS.
+                Dr. Jan Duffy works from {siteConfig.address.street}.
               </p>
               <div className="flex flex-col sm:flex-row gap-3">
                 <a

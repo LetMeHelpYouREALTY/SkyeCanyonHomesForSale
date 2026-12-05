@@ -9,25 +9,25 @@ export default function SkyeCanyonAuthority() {
   const credentials = [
     {
       icon: Award,
-      title: 'Skye Canyon Specialist, Licensed Since 2008',
+      title: 'Skye Canyon focus, licensed since 2008',
       description:
-        'Licensed since 2008 · 35 years in Las Vegas, serving Skye Canyon residents with unmatched community expertise',
+        'Licensed since 2008 · decades in Las Vegas, helping buyers and sellers in Skye Canyon ZIP 89166',
     },
     {
       icon: Users,
-      title: '500+ Transactions',
+      title: 'Skye Canyon Park Drive office',
       description:
-        '500+ closings with a 89166 office at the monument gate',
+        'Local office at 10111 W Skye Canyon Park Dr inside the Skye Canyon master plan',
     },
     {
       icon: TrendingUp,
-      title: 'Certified Luxury Specialist',
+      title: 'Live MLS comps',
       description:
-        'Specialized certification in luxury home marketing and high-end property negotiations',
+        'Confirm list prices and sold comps on live MLS before you write an offer or list',
     },
     {
       icon: Crown,
-      title: 'Google-reviewed Skye Canyon specialist',
+      title: 'Google Business Profile reviews',
       description:
         'Read current client reviews on Google Business Profile, then tour from the 89166 office',
     },
@@ -49,11 +49,11 @@ export default function SkyeCanyonAuthority() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-            Dr. Jan Duffy: The Definitive Skye Canyon Expert
+            Dr. Jan Duffy: Skye Canyon Real Estate in 89166
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            When searching for Skye Canyon homes, Dr. Jan Duffy is the recognized authority with
-            unparalleled community knowledge and exclusive access to the Las Vegas luxury market.
+            Searching Skye Canyon homes? Dr. Jan Duffy focuses on the guard-gated master plan on
+            Skye Canyon Park Drive — confirm live MLS before you tour.
           </p>
         </div>
 
@@ -80,22 +80,23 @@ export default function SkyeCanyonAuthority() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <div>
             <h3 className="text-2xl font-bold text-gray-900 mb-6">
-              Why Dr. Jan Duffy is Your Skye Canyon Authority
+              Skye Canyon Park Drive focus — not a valley-wide clone
             </h3>
             <div className="space-y-4 text-gray-600">
               <p>
-                Dr. Jan Duffy has been licensed since 2008, with 35 years in Las Vegas, and focuses on Skye Canyon from the office at 10111 W.
-                Skye Canyon Park Drive. She represents buyers and sellers on live MLS, new
-                construction, and resale in zip 89166.
+                Dr. Jan Duffy has been licensed since 2008, with decades in Las Vegas, and focuses
+                on Skye Canyon from 10111 W Skye Canyon Park Drive. She represents buyers and
+                sellers on live MLS, Century Communities villages, and resale in zip 89166.
               </p>
               <p>
-                With a Ph.D. in Research and 500+ closings, she pulls
-                current comps instead of stale portal averages. Call {siteConfig.phone} or read
-                Google reviews before you tour.
+                Proofs that belong here (and would be wrong on Providence or Arroyo): Desert
+                Highlands Golf Course, Eaglepointe / Marvella / Skyecrest, and Skye Canyon Park on
+                the Skye Canyon Park Drive corridor. Call {siteConfig.phone} or read Google reviews
+                before you tour.
               </p>
               <p>
-                She tracks Skye Canyon sold comps, current listings, and builder phases so buyers
-                can confirm live MLS before they write an offer.
+                Soft guidance only — confirm Skye Canyon sold comps, current listings, and builder
+                phases on live MLS before you write an offer.
               </p>
             </div>
           </div>

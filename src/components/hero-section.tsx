@@ -8,19 +8,19 @@ export default function HeroSection() {
 
   return (
     <PageHero
-      title="Skye Canyon Homes for Sale"
-      subtitle="Dr. Jan Duffy, REALTOR® — luxury homes, new construction, and resale in Las Vegas NV 89166. Century Communities specialist."
+      title={`${siteConfig.hyperlocal.entity} Homes for Sale | Dr. Jan Duffy`}
+      subtitle={`Dr. Jan Duffy, REALTOR® — ${siteConfig.hyperlocal.niche} in Las Vegas NV ${siteConfig.hyperlocal.zip}. Office on Skye Canyon Park Drive.`}
       {...hero}
       minHeight="lg"
     >
       <div className="flex flex-wrap justify-center gap-8 mb-10">
         <div className="text-center">
-          <div className="text-3xl font-bold">Since 2008</div>
-          <div className="text-sm text-white/80">Licensed</div>
+          <div className="text-3xl font-bold">Dr. Jan Duffy</div>
+          <div className="text-sm text-white/80">Skye Canyon REALTOR®</div>
         </div>
         <div className="text-center">
-          <div className="text-3xl font-bold">{siteConfig.address.zip}</div>
-          <div className="text-sm text-white/80">Skye Canyon office</div>
+          <div className="text-3xl font-bold">{siteConfig.hyperlocal.zip}</div>
+          <div className="text-sm text-white/80">Skye Canyon Park Drive</div>
         </div>
       </div>
 

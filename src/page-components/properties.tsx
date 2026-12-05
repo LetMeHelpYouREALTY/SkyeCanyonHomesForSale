@@ -1,6 +1,7 @@
 'use client';
 
 import { useSearchParams } from '@/hooks/use-search-params';
+import AeoLeadAnswer from '@/components/aeo-lead-answer';
 import BackToTop from '@/components/back-to-top';
 import Breadcrumb from '@/components/breadcrumb';
 import FAQSection from '@/components/faq-section';
@@ -25,13 +26,18 @@ export default function Properties() {
       <div className="min-h-screen bg-gray-50">
 
         <PageHero
-          title="Skye Canyon Homes Properties MLS Listings Nevada 89166"
-          subtitle="Live MLS homes for sale in Skye Canyon, Las Vegas NV 89166."
+          title={`${siteConfig.hyperlocal.entity} Homes for Sale | Dr. Jan Duffy · ${siteConfig.hyperlocal.zip}`}
+          subtitle={`Live MLS homes for sale in ${siteConfig.hyperlocal.entity}, Las Vegas NV ${siteConfig.hyperlocal.zip}, with Dr. Jan Duffy.`}
           {...getHeroImageProps('properties')}
           minHeight="md"
         >
           <HeroSearchCtas />
         </PageHero>
+
+        <AeoLeadAnswer
+          page="homes"
+          heading={`Where can I find ${siteConfig.hyperlocal.entity} homes for sale in ${siteConfig.hyperlocal.zip}?`}
+        />
 
         {/* Breadcrumb Navigation */}
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8">
