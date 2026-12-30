@@ -1,6 +1,6 @@
 'use client';
 
-import { CheckCircle, MapPin, Phone, Star, TrendingUp } from 'lucide-react';
+import { CheckCircle, MapPin, Phone, TrendingUp } from 'lucide-react';
 import { useState } from 'react';
 import { Badge } from '@/components/ui/badge';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
@@ -13,8 +13,6 @@ interface BusinessProfileData {
   phone: string;
   website: string;
   hours: string[];
-  rating: number;
-  reviewCount: number;
   verificationStatus: 'verified' | 'pending' | 'unverified';
   categories: string[];
   attributes: string[];
@@ -43,8 +41,6 @@ export default function GoogleBusinessProfileDashboard() {
       'Saturday: 8:00 AM – 8:00 PM',
       'Sunday: 8:00 AM – 8:00 PM',
     ],
-    rating: 4.9,
-    reviewCount: 47,
     verificationStatus: 'verified',
     categories: ['Real Estate Agent', 'Real Estate Agency'],
     attributes: [
@@ -170,17 +166,6 @@ export default function GoogleBusinessProfileDashboard() {
         {/* Overview Tab */}
         <TabsContent value="overview" className="space-y-4">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
-            <Card>
-              <CardContent className="p-4">
-                <div className="flex items-center space-x-2">
-                  <Star className="h-4 w-4 text-yellow-500" />
-                  <span className="text-sm font-medium">Rating</span>
-                </div>
-                <div className="text-2xl font-bold">{profileData.rating}</div>
-                <p className="text-xs text-gray-500">{profileData.reviewCount} reviews</p>
-              </CardContent>
-            </Card>
-
             <Card>
               <CardContent className="p-4">
                 <div className="flex items-center space-x-2">

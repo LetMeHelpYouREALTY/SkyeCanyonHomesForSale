@@ -28,7 +28,7 @@ export default function PreferenceCollector() {
   ];
 
   const lifestyles = [
-    { id: 'family', label: '👨‍👩‍👧‍👦 Family-Focused', value: 'family' },
+    { id: 'family', label: '🌳 Near Parks & Schools', value: 'family' },
     { id: 'entertaining', label: '🎉 Love Entertaining', value: 'entertaining' },
     { id: 'quiet', label: '🤫 Quiet & Private', value: 'quiet' },
     { id: 'active', label: '🏃 Active Lifestyle', value: 'active' },

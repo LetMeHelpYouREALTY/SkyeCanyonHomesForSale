@@ -178,9 +178,9 @@ function generateIntelligentFallback(query: string, context: string) {
   if (queryLower.includes('school')) {
     return {
       suggestions: [
-        'Show me homes near top-rated schools',
+        'Show me homes near Arbor View High School',
         'Properties in Canyon Springs High School zone',
-        'Family-friendly neighborhoods in Skye Canyon',
+        'Neighborhoods near parks in Skye Canyon',
         'Elementary schools with highest ratings',
         'School district boundaries in Las Vegas 89166',
       ],
@@ -235,7 +235,7 @@ function generateIntelligentFallback(query: string, context: string) {
     return {
       suggestions: [
         'First-time buyer programs in Nevada',
-        'Best neighborhoods for families',
+        'Neighborhoods with the most parks',
         'Home inspection checklist',
         'Financing options for luxury homes',
         'Timeline for buying in Skye Canyon',
@@ -412,7 +412,7 @@ ${propertyContext}
 Skye Canyon (89113) Key Facts:
 - Premium northwest Las Vegas master-planned community
 - Luxury homes $600K-$2M+ with strong appreciation
-- Top-rated schools and family amenities
+- Nearby schools (check zoning with CCSD), parks and pools
 - Golf course community near Red Rock Canyon
 - Resort-style living with hiking trails and parks
 
@@ -1373,7 +1373,7 @@ User Question: ${sanitizedQuery}`;
       const queryLower = sanitizedQuery.toLowerCase();
 
       if (queryLower.includes('school')) {
-        // For school queries, return properties near good schools
+        // For school queries, return properties near named schools
         relevantProperties = properties
           .filter(
             (p) =>
@@ -1393,7 +1393,7 @@ User Question: ${sanitizedQuery}`;
       // Generate contextual suggestions
       const suggestions = [
         'Show me luxury homes in Skye Canyon',
-        'What are the best schools in the area?',
+        'Which schools serve this area?',
         'Current market trends and pricing',
         'Properties with pools and mountain views',
         'Homes near TPC Las Vegas golf course',

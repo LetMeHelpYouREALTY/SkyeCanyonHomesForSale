@@ -22,7 +22,7 @@ export default function AISearchAssistant() {
     'Homes under $800k in Skye Canyon',
     '3 bedroom houses with pool',
     "What's my home worth?",
-    'Best schools in the area',
+    'Schools that serve the area',
     'Market trends in Skye Canyon',
   ];
 

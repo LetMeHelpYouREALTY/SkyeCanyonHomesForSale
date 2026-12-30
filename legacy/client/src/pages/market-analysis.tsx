@@ -101,10 +101,10 @@ export default function MarketAnalysis() {
               </div>
 
               <div className="bg-gray-50 p-6 rounded-lg">
-                <h3 className="text-xl font-semibold mb-4 text-realscout-blue">Family-Friendly</h3>
+                <h3 className="text-xl font-semibold mb-4 text-realscout-blue">Parks and Schools Nearby</h3>
                 <p className="text-gray-700">
-                  Top-rated schools, parks, and family amenities make this ideal for growing
-                  families.
+                  Nearby schools (check zoning with CCSD), parks, and pools make this a fit for buyers wanting
+                  space near parks.
                 </p>
               </div>
 

@@ -29,7 +29,7 @@ export default function SkyeCanyonParks() {
     {
       name: 'Eagle Canyon Park',
       description:
-        'Family-friendly park featuring play structures and open spaces for recreational activities.',
+        'Park featuring play structures and open spaces for recreational activities.',
       features: ['Play structures', 'Open green spaces', 'Walking paths'],
       highlights: ['Family-oriented design', 'Safe play environment'],
     },
@@ -60,7 +60,7 @@ export default function SkyeCanyonParks() {
     {
       question: 'What parks are available in Skye Canyon Las Vegas?',
       answer:
-        'Skye Canyon features five community parks: the 15-acre Skye Canyon Park (main hub), Eagle Canyon Park, Skye View Park, Big Skye Park, and Starlight Park, each offering unique recreational amenities and family-friendly features.',
+        'Skye Canyon features five community parks: the 15-acre Skye Canyon Park (main hub), Eagle Canyon Park, Skye View Park, Big Skye Park, and Starlight Park, each offering unique recreational amenities.',
     },
     {
       question: 'What are the hours for Skye Canyon Park?',
@@ -78,9 +78,9 @@ export default function SkyeCanyonParks() {
         'Skye Canyon parks offer basketball courts with 6 hoops, grass fields with football and soccer goal posts, walking paths, and various play structures for active outdoor recreation.',
     },
     {
-      question: 'Are Skye Canyon parks good for families with children?',
+      question: 'What play areas do Skye Canyon parks have?',
       answer:
-        'Absolutely! Skye Canyon parks feature covered play areas, splash pads, safe play structures, basketball courts, and family-friendly amenities designed for children of all ages.',
+        'Skye Canyon parks feature covered play areas, splash pads, play structures, and basketball courts.',
     },
     {
       question: 'Can I host events at Skye Canyon parks?',
@@ -292,9 +292,9 @@ export default function SkyeCanyonParks() {
                 <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
                   <Users className="w-8 h-8 text-blue-600" />
                 </div>
-                <h3 className="text-lg font-semibold text-gray-900 mb-2">Family Friendly</h3>
+                <h3 className="text-lg font-semibold text-gray-900 mb-2">Play Areas</h3>
                 <p className="text-gray-600">
-                  Safe play areas and amenities designed for families with children of all ages.
+                  Covered play areas, splash pads, and play structures.
                 </p>
               </div>
 

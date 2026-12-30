@@ -471,7 +471,7 @@ export default function NeighborhoodHeatmap() {
                   </div>
                   <div className="text-xs text-gray-500">
                     {localInsights.demographicInsights.familyFriendly
-                      ? 'Family-friendly'
+                      ? 'Parks nearby'
                       : 'Mixed demographics'}
                   </div>
                 </CardContent>

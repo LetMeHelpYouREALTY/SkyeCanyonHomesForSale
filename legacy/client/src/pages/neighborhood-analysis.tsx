@@ -116,7 +116,7 @@ export default function NeighborhoodAnalysis() {
                 <CardContent className="p-6 text-center">
                   <div className="text-3xl font-bold text-purple-600 mb-2">9/10</div>
                   <div className="text-gray-600">School Rating</div>
-                  <div className="text-sm text-gray-500 mt-1">Top-Rated Schools</div>
+                  <div className="text-sm text-gray-500 mt-1">Nearby Schools</div>
                 </CardContent>
               </Card>
 
@@ -184,7 +184,7 @@ export default function NeighborhoodAnalysis() {
                       <span className="font-medium">$780K avg</span>
                     </div>
                     <div className="text-sm text-green-600 mt-4">
-                      Strong appreciation, family-friendly
+                      Strong appreciation, parks nearby
                     </div>
                   </div>
                 </CardContent>
@@ -235,7 +235,7 @@ export default function NeighborhoodAnalysis() {
             {
               question: 'Which Las Vegas neighborhood has the best investment potential?',
               answer:
-                'Skye Canyon and Summerlin West show the strongest investment potential with consistent appreciation, low crime rates, top-rated schools, and premium amenities. These guard-gated communities maintain their value well.',
+                'Skye Canyon and Summerlin West show the strongest investment potential with consistent appreciation and premium amenities. These guard-gated communities maintain their value well.',
             },
             {
               question: 'How do school ratings affect property values?',
@@ -245,7 +245,7 @@ export default function NeighborhoodAnalysis() {
             {
               question: 'What makes Skye Canyon stand out from other neighborhoods?',
               answer:
-                'Skye Canyon offers 24/7 guard-gated security, Desert Highlands Golf Course, top-rated schools (9/10), low crime rates, and proximity to Red Rock Canyon - all while maintaining strong market performance.',
+                'Skye Canyon offers 24/7 guard-gated security, Desert Highlands Golf Course, nearby schools, and proximity to Red Rock Canyon - all while maintaining strong market performance.',
             },
             {
               question: 'How often is the market data updated?',

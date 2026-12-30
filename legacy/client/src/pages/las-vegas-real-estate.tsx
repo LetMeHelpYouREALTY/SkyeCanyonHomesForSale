@@ -68,7 +68,7 @@ export default function LasVegasRealEstate() {
                   <h3 className="text-xl font-semibold mb-2">Northwest Las Vegas</h3>
                   <p className="text-realscout-blue font-semibold mb-2">$350K - $900K+</p>
                   <p className="text-gray-600">
-                    Guard-gated communities, golf courses, family-friendly
+                    Guard-gated communities, golf courses, parks and trails
                   </p>
                 </CardContent>
               </Card>
@@ -98,7 +98,7 @@ export default function LasVegasRealEstate() {
             {
               question: 'What are the best areas to buy real estate in Las Vegas?',
               answer:
-                'Top Las Vegas areas include Skye Canyon (guard-gated luxury), Henderson (family-friendly), Summerlin (master-planned), The Ridges (high-end), and Northwest Las Vegas communities. Each area offers unique amenities and lifestyle benefits.',
+                'Top Las Vegas areas include Skye Canyon (guard-gated luxury), Henderson (parks and Lake Las Vegas), Summerlin (master-planned), The Ridges (high-end), and Northwest Las Vegas communities. Each area offers unique amenities and lifestyle benefits.',
             },
             {
               question: 'How is the Las Vegas real estate market currently performing?',

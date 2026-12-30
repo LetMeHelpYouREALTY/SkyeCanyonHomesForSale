@@ -103,7 +103,7 @@ export default function AuthenticPropertyListings() {
                 <li>• TPC Las Vegas golf course access</li>
                 <li>• Desert Highlands amenities</li>
                 <li>• Walking trails and parks</li>
-                <li>• Top-rated schools nearby</li>
+                <li>• Nearby schools (check zoning with CCSD)</li>
               </ul>
             </div>
             <div>

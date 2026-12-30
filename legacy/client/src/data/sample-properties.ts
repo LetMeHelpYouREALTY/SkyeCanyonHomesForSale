@@ -80,7 +80,7 @@ export const sampleProperties: Property[] = [
     status: 'Active',
     coordinates: { lat: 36.3168948, lng: -115.3198838 },
     propertyType: 'standard',
-    description: 'Beautiful single-story home perfect for families. Features open floor plan, updated kitchen, and spacious backyard.',
+    description: 'Beautiful single-story home. Features open floor plan, updated kitchen, and spacious backyard.',
     yearBuilt: 2018,
     lotSize: 7000,
     mlsId: 'SC004567',

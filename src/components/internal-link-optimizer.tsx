@@ -102,7 +102,7 @@ export function ContextualContent() {
         </p>
 
         <p>
-          Families particularly appreciate access to <ContentLinks.Schools /> and the convenience of
+          Buyers can look up <ContentLinks.Schools /> and use the convenience of
           our advanced <ContentLinks.VoiceSearch /> platform for discovering properties that match
           your specific criteria.
         </p>

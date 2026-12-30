@@ -122,7 +122,7 @@ export default function VoiceAssistant() {
           "I can provide a comprehensive home valuation using the latest Skye Canyon market data and recent comparable sales. What's your property address?";
       } else if (lowerCommand.includes('schools') || lowerCommand.includes('education')) {
         response =
-          'Skye Canyon is served by excellent schools including Skye Canyon Elementary and Northwest Career & Technical Academy. The area is known for its family-friendly environment and top-rated educational options.';
+          'Skye Canyon is served by schools including Skye Canyon Elementary and Northwest Career & Technical Academy. Check zoning with CCSD for any address.';
       } else if (lowerCommand.includes('amenities') || lowerCommand.includes('community')) {
         response =
           "Skye Canyon features hiking trails, parks, shopping at Downtown Summerlin, and stunning Red Rock Canyon access. It's one of Las Vegas's most desirable communities with resort-style amenities.";

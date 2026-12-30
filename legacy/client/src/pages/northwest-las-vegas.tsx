@@ -15,7 +15,7 @@ export default function NorthwestLasVegas() {
     },
     {
       name: 'Centennial Hills',
-      description: 'Family-friendly master-planned community',
+      description: 'Master-planned community with parks and trails',
       priceRange: '$350K - $650K',
       features: ['Top Schools', 'Parks', 'Shopping'],
     },
@@ -59,7 +59,7 @@ export default function NorthwestLasVegas() {
             </h1>
             <p className="text-xl mb-8 opacity-90 max-w-3xl mx-auto">
               Discover luxury homes in Las Vegas's most desirable northwest communities. From
-              guard-gated Skye Canyon to family-friendly Centennial Hills.
+              guard-gated Skye Canyon to Centennial Hills and its parks.
             </p>
             <div className="flex items-center justify-center text-lg">
               <MapPin className="w-6 h-6 mr-2" />
@@ -192,7 +192,7 @@ export default function NorthwestLasVegas() {
                 <div className="flex items-start">
                   <Shield className="w-6 h-6 text-realscout-blue mr-4 mt-1 flex-shrink-0" />
                   <div>
-                    <h3 className="text-xl font-semibold mb-2">Top-Rated Schools</h3>
+                    <h3 className="text-xl font-semibold mb-2">Nearby Schools</h3>
                     <p className="text-gray-600">
                       Access to some of Clark County's highest-rated schools, making it perfect for
                       families with children.
